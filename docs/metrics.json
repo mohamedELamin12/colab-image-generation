@@ -1,0 +1,168 @@
+{
+  "external_service": "pollinations.ai (sana)",
+  "note": "README examples only; the notebook produces its own images with SDXL-Lightning / FLUX.1-schnell on a Colab T4 at bucket_size('1:1', 1024*1024, 64) = 1024x1024",
+  "size": [
+    1024,
+    1024
+  ],
+  "images": [
+    {
+      "file": "docs/examples/a-red-fox-sitting-in-fresh-snow-pine-for.png",
+      "prompt": "a red fox sitting in fresh snow, pine forest at sunrise, soft light, wildlife photograph, shallow depth of field",
+      "seed": 7,
+      "size": [
+        768,
+        768
+      ],
+      "service": "pollinations.ai (sana)",
+      "seconds": 1.4,
+      "bytes": 428629,
+      "mean": [
+        107.9,
+        108.7,
+        113.8
+      ],
+      "std": [
+        56.7,
+        61.5,
+        70.6
+      ],
+      "constant": false,
+      "embedded_keys": [
+        "model",
+        "note",
+        "prompt",
+        "seed"
+      ],
+      "embedded_model": "pollinations.ai sana (external example)"
+    },
+    {
+      "file": "docs/examples/a-cozy-reading-corner-by-a-rainy-window.png",
+      "prompt": "a cozy reading corner by a rainy window, warm lamp, stacked books, cat on a knitted blanket, photorealistic interior",
+      "seed": 8,
+      "size": [
+        768,
+        768
+      ],
+      "service": "pollinations.ai (sana)",
+      "seconds": 5.8,
+      "bytes": 410647,
+      "mean": [
+        104.2,
+        91.0,
+        79.7
+      ],
+      "std": [
+        71.5,
+        76.3,
+        77.1
+      ],
+      "constant": false,
+      "embedded_keys": [
+        "model",
+        "note",
+        "prompt",
+        "seed"
+      ],
+      "embedded_model": "pollinations.ai sana (external example)"
+    },
+    {
+      "file": "docs/examples/a-futuristic-electric-motorcycle-in-a-ne.png",
+      "prompt": "a futuristic electric motorcycle in a neon-lit city street at night, cinematic lighting, product shot",
+      "seed": 9,
+      "size": [
+        768,
+        768
+      ],
+      "service": "pollinations.ai (sana)",
+      "seconds": 3.9,
+      "bytes": 463696,
+      "mean": [
+        23.7,
+        43.5,
+        52.4
+      ],
+      "std": [
+        38.0,
+        42.2,
+        42.2
+      ],
+      "constant": false,
+      "embedded_keys": [
+        "model",
+        "note",
+        "prompt",
+        "seed"
+      ],
+      "embedded_model": "pollinations.ai sana (external example)"
+    },
+    {
+      "file": "docs/examples/a-bowl-of-ramen-on-a-wooden-table-steam.png",
+      "prompt": "a bowl of ramen on a wooden table, steam rising, soft window light, food photography, 50mm lens",
+      "seed": 10,
+      "size": [
+        768,
+        768
+      ],
+      "service": "pollinations.ai (sana)",
+      "seconds": 6.6,
+      "bytes": 408805,
+      "mean": [
+        120.1,
+        105.4,
+        85.3
+      ],
+      "std": [
+        68.2,
+        68.0,
+        65.3
+      ],
+      "constant": false,
+      "embedded_keys": [
+        "model",
+        "note",
+        "prompt",
+        "seed"
+      ],
+      "embedded_model": "pollinations.ai sana (external example)"
+    }
+  ],
+  "bucket_sizes": [
+    {
+      "aspect": "1:1",
+      "width": 1024,
+      "height": 1024,
+      "megapixels": 1.049
+    },
+    {
+      "aspect": "4:3",
+      "width": 1152,
+      "height": 896,
+      "megapixels": 1.032
+    },
+    {
+      "aspect": "3:2",
+      "width": 1280,
+      "height": 832,
+      "megapixels": 1.065
+    },
+    {
+      "aspect": "3:4",
+      "width": 896,
+      "height": 1152,
+      "megapixels": 1.032
+    },
+    {
+      "aspect": "16:9",
+      "width": 1344,
+      "height": 768,
+      "megapixels": 1.032
+    },
+    {
+      "aspect": "9:16",
+      "width": 768,
+      "height": 1344,
+      "megapixels": 1.032
+    }
+  ]
+}
