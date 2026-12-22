@@ -9,3 +9,5 @@ outputs/
 *.jpeg
 *.zip
 .DS_Store
+# README visuals are committed
+!docs/**/*.png
